@@ -12,7 +12,7 @@ const __dirname = path.dirname(__filename);
 const GITHUB_OWNER = 'tareqalrawdhi-pixel';
 const GITHUB_REPO = 'mushaf-almadinah-android';
 const RAW_ASSETS_BASE = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/main/app/src/main/assets`;
-const APK_DOWNLOAD_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}/releases/latest/download/mushaf-almadinah.apk`;
+const APK_DOWNLOAD_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}/releases/download/v1.0.1/MushafAlMadinah-v1.0.1-release.apk`;
 const GITHUB_REPO_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}`;
 const GITHUB_RELEASES_API = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/releases/latest`;
 
@@ -154,7 +154,7 @@ async function startServer(): Promise<void> {
         assets?: Array<{name?: string; size?: number; browser_download_url?: string}>;
       };
 
-      const apkAsset = data.assets?.find((a) => a.name === 'mushaf-almadinah.apk') ?? data.assets?.find((a) => a.name?.endsWith('.apk'));
+      const apkAsset = data.assets?.find((a) => a.name === 'MushafAlMadinah-v1.0.1-release.apk') ?? data.assets?.find((a) => a.name?.endsWith('.apk'));
 
       res.json({
         ...basePayload,

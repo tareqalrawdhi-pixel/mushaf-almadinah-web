@@ -1,7 +1,7 @@
 import {ReciterInfo, ShareCardTheme, TafsirSource} from '../types/quran';
 
 export const APK_DOWNLOAD_URL =
-  'https://github.com/tareqalrawdhi-pixel/mushaf-almadinah-android/releases/latest/download/mushaf-almadinah.apk';
+  'https://github.com/tareqalrawdhi-pixel/mushaf-almadinah-android/releases/download/v1.0.1/MushafAlMadinah-v1.0.1-release.apk';
 
 export const GITHUB_REPO_URL = 'https://github.com/tareqalrawdhi-pixel/mushaf-almadinah-android';
 export const GITHUB_RELEASES_URL = `${GITHUB_REPO_URL}/releases`;
