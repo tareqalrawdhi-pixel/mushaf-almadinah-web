@@ -5,6 +5,7 @@ export const APK_DOWNLOAD_URL =
 
 export const GITHUB_REPO_URL = 'https://github.com/tareqalrawdhi-pixel/mushaf-almadinah-android';
 export const GITHUB_RELEASES_URL = `${GITHUB_REPO_URL}/releases`;
+export const WEB_APP_URL = 'https://mushaf-almadinah-web.vercel.app';
 export const SUPPORT_EMAIL = 'tareqalrawdhi@gmail.com';
 
 export const MUSHAF_PAGE_WIDTH = 1024;
