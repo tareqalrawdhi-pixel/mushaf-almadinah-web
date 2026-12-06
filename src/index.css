@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root,
+.theme-sepia {
+  --mushaf-bg: #efe3c8;
+  --mushaf-surface: #e5d4b2;
+  --mushaf-surface-variant: #d9c59e;
+  --mushaf-ink: #281d12;
+  --mushaf-secondary-ink: #634f3a;
+  --mushaf-primary: #5c3d1e;
+  --mushaf-primary-fg: #ffffff;
+  --mushaf-primary-container: #dfcbb0;
+  --mushaf-gold: #9f7422;
+  --mushaf-gold-container: #e7d3a6;
+  --mushaf-outline: #c3ae88;
+  --mushaf-highlight-fill: rgba(200, 150, 44, 0.27);
+  --mushaf-toolbar: rgba(229, 212, 178, 0.96);
+}
+
+.theme-parchment {
+  --mushaf-bg: #faf6ee;
+  --mushaf-surface: #f2ead9;
+  --mushaf-surface-variant: #e9dec7;
+  --mushaf-ink: #1d1915;
+  --mushaf-secondary-ink: #5d5346;
+  --mushaf-primary: #0f4c3a;
+  --mushaf-primary-fg: #ffffff;
+  --mushaf-primary-container: #d6ede3;
+  --mushaf-gold: #b88a2e;
+  --mushaf-gold-container: #f3e4be;
+  --mushaf-outline: #d2c4a8;
+  --mushaf-highlight-fill: rgba(212, 175, 55, 0.27);
+  --mushaf-toolbar: rgba(242, 234, 217, 0.96);
+}
+
+.theme-night,
+.dark {
+  --mushaf-bg: #0e1412;
+  --mushaf-surface: #16201c;
+  --mushaf-surface-variant: #1e2b26;
+  --mushaf-ink: #eae3d2;
+  --mushaf-secondary-ink: #a9b5ae;
+  --mushaf-primary: #6bc4a6;
+  --mushaf-primary-fg: #06251c;
+  --mushaf-primary-container: #1a3a2f;
+  --mushaf-gold: #d4af5a;
+  --mushaf-gold-container: #332912;
+  --mushaf-outline: #2e3f38;
+  --mushaf-highlight-fill: rgba(212, 175, 90, 0.26);
+  --mushaf-toolbar: rgba(22, 32, 28, 0.96);
+}
+
+@layer base {
+  html {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: var(--mushaf-bg);
+    color: var(--mushaf-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--mushaf-bg);
+    color: var(--mushaf-ink);
+    overflow-x: hidden;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.font-cairo {
+  font-family: 'Cairo', system-ui, sans-serif;
+}
+
+.font-amiri {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-scheherazade {
+  font-family: 'Scheherazade New', 'Amiri', serif;
+}
+
+.font-reem-kufi {
+  font-family: 'Reem Kufi', 'Cairo', sans-serif;
+}
+
+/* Official Mushaf Page PNG theme adaptation matching ColorMatrix from Android app */
+.mushaf-page-parchment {
+  filter: contrast(1.03) sepia(0.08);
+}
+
+.mushaf-page-sepia {
+  filter: sepia(0.26) brightness(0.95) contrast(1.03);
+}
+
+.mushaf-page-night {
+  filter: invert(0.91) hue-rotate(155deg) brightness(0.94) contrast(1.08);
+}
+
+/* Subtle Islamic geometric pattern background */
+.islamic-watermark-bg {
+  background-image: radial-gradient(circle at 1px 1px, var(--mushaf-gold) 1px, transparent 0);
+  background-size: 36px 36px;
+}
+
+/* Tabular figures for page numbers, ayah numbers, and audio timers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
