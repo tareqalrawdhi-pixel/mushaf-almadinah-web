@@ -11,7 +11,7 @@ import {
   Smartphone,
   Sparkles,
 } from 'lucide-react';
-import {APK_DOWNLOAD_URL, GITHUB_RELEASES_URL, GITHUB_REPO_URL} from '../data/catalogs';
+import {APK_DOWNLOAD_URL, GITHUB_RELEASES_URL, GITHUB_REPO_URL, WEB_APP_URL} from '../data/catalogs';
 import {formatBytesArabic} from '../services/audioCacheService';
 import {ReleaseInfo} from '../types/quran';
 
@@ -99,6 +99,15 @@ export const AndroidAppShowcaseView: React.FC<AndroidAppShowcaseViewProps> = ({
               <BookOpen className="w-5 h-5 text-[var(--mushaf-primary)]" />
               <span>فتح المصحف على الويب</span>
             </button>
+            <a
+              href={WEB_APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="min-h-[50px] px-5 py-3 rounded-xl border border-[var(--mushaf-gold)]/70 bg-[var(--mushaf-surface)] hover:bg-[var(--mushaf-surface-variant)] inline-flex items-center justify-center gap-2 text-sm sm:text-base font-semibold whitespace-nowrap transition-colors"
+            >
+              <ExternalLink className="w-5 h-5 text-[var(--mushaf-primary)]" />
+              <span>فتح الموقع الرسمي</span>
+            </a>
           </div>
 
           <div className="text-xs text-[var(--mushaf-secondary-ink)] space-y-1 pt-1">
